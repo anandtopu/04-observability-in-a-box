@@ -1,4 +1,4 @@
-# P04 — Observability-in-a-Box (Cobalt Bank and Northstar Retail, composite scenarios)
+# P04: Observability-in-a-Box with OpenTelemetry, Prometheus and Grafana (composite scenarios)
 
 A learning build from the FDE Onboarding Handbook: Beacon's standard observability pack for the Freightline microservices ([P02](https://github.com/anandtopu/02-freightline-microservices)). It covers:
 - OTLP-only services, with gateway and agent OpenTelemetry Collectors;
@@ -219,3 +219,9 @@ sloth generate -i deploy/observability/slo/orders.yaml -o deploy/observability/s
 ```
 
 Runtime checks against the lab (port-forwards from section 6): `tests/m0-smoke.sh`, `tests/m3-correlation.sh`, `tests/m4-pipeline.sh`, `tests/burn-tests.sh`, `tests/sink-outage.sh`, `tests/m8-correlation.py`, `tests/m8-matrix.sh`, `tests/m8-sink-freshness.sh`.
+
+## Related projects
+
+- [Forward Deployed Engineer Roadmap](https://github.com/anandtopu/guide-to-be-a-forward-deployed-engineer): 128 lessons and interview prep
+- [Legacy Integration Gateway](https://github.com/anandtopu/01-foundations-microservices-and-delivery): FastAPI in front of SFTP and SOAP
+- [MetricMesh](https://github.com/anandtopu/metricmesh): time-series anomaly detection
